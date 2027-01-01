@@ -12,7 +12,23 @@ I study Statistics and Data Science at IIT Kanpur. I build interactive tools and
 
 ## Interactive tools
 
-- **[After 12th](https://github.com/its-rhythm-here/after-12th)** · Trace ten routes through Indian entrance exams, degrees and careers in a searchable JavaScript and SVG map.
+- **[After 12th V3.0](https://github.com/its-rhythm-here/after-12th)** · **[Live demo](https://its-rhythm-here.github.io/after-12th/)**
+
+  Explore 10 pathways after Class 12 on a searchable map built with JavaScript and SVG. [Compare routes to a B.Tech degree](https://its-rhythm-here.github.io/after-12th/?path=JEE&view=map) or switch to a step-by-step guide.
+
+  [![After 12th V3.0 on desktop and mobile, with search and eight exam shortcuts. Open the live demo.](https://raw.githubusercontent.com/its-rhythm-here/after-12th/8ae9e6e70ccd6993587407f82eed84fc3a4e8d04/docs/home.png)](https://its-rhythm-here.github.io/after-12th/)
+
+  <details>
+  <summary>View the pathway directory, engineering map and exam details</summary>
+
+  ![Illustrated directory of 10 pathways, including engineering, medicine and entrepreneurship.](https://raw.githubusercontent.com/its-rhythm-here/after-12th/8ae9e6e70ccd6993587407f82eed84fc3a4e8d04/docs/directory.png)
+
+  ![The desktop map compares routes to B.Tech while the phone shows the steps through JEE Advanced.](https://raw.githubusercontent.com/its-rhythm-here/after-12th/8ae9e6e70ccd6993587407f82eed84fc3a4e8d04/docs/engineering.png)
+
+  ![JEE Mains requirements, duration and references beside the desktop map and in a mobile panel.](https://raw.githubusercontent.com/its-rhythm-here/after-12th/8ae9e6e70ccd6993587407f82eed84fc3a4e8d04/docs/exam.png)
+
+  </details>
+
 - **[Goodreads dashboard](https://github.com/its-rhythm-here/goodreads-dashboard)** · Compare ratings across genres, authors and publication years in an R Shiny dashboard covering 500 books.
 
 ## Financial data
